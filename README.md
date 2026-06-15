@@ -30,7 +30,7 @@ Variables disponibles:
 
 ## Poblar la base de datos
 
-Ejecuta el seed para crear la tabla e insertar los 6 álbumes iniciales:
+Los datos iniciales se encuentran en `data/albumes.json`. El seed crea la tabla en SQLite y carga ese archivo:
 
 ```bash
 pnpm run seed

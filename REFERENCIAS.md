@@ -1,5 +1,9 @@
 # Referencias
 
+## Datos iniciales
+
+- `data/albumes.json` — Fuente de los 6 álbumes iniciales cargados al ejecutar el seed
+
 ## Documentación oficial
 
 - [Node.js SQLite (node:sqlite)](https://nodejs.org/api/sqlite.html) — Módulo nativo de SQLite en Node.js
