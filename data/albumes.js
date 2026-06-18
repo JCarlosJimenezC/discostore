@@ -1,7 +1,4 @@
-import { DatabaseSync } from "node:sqlite";
-import { cwd } from "node:process";
-
-const db = new DatabaseSync(`${cwd()}/data/albumes.db`);
+import { db } from "./db.js";
 
 export const getAll = () => {
   const query = db.prepare("SELECT * FROM albumes");
